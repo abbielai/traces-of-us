@@ -1,0 +1,2131 @@
+{
+"places": [
+[
+"TPE",
+"Taipei",
+"Taiwan",
+25.033,
+121.565
+],
+[
+"YVR",
+"Vancouver",
+"Canada",
+49.283,
+-123.121
+],
+[
+"TNN",
+"Tainan",
+"Taiwan",
+22.991,
+120.185
+],
+[
+"NYC",
+"New York",
+"United States",
+40.713,
+-74.006
+],
+[
+"HGH",
+"Hangzhou",
+"China",
+30.274,
+120.155
+],
+[
+"RFD",
+"Rockford",
+"United States",
+42.271,
+-89.094
+],
+[
+"YYZ",
+"Toronto",
+"Canada",
+43.653,
+-79.383
+],
+[
+"GBR",
+"Cambridge",
+"United Kingdom",
+52.205,
+0.119
+],
+[
+"HSZ",
+"Hsinchu",
+"Taiwan",
+24.804,
+120.971
+],
+[
+"YEG",
+"Edmonton",
+"Canada",
+53.546,
+-113.494
+],
+[
+"MEX",
+"Mexico City",
+"Mexico",
+19.433,
+-99.133
+],
+[
+"IND",
+"Indiana",
+"United States",
+39.768,
+-86.158
+],
+[
+"DXB",
+"Dubai",
+"United Arab Emirates",
+25.205,
+55.271
+],
+[
+"YCD",
+"Nanaimo",
+"Canada",
+49.166,
+-123.94
+]
+],
+"participants": [
+{
+"id": "SE01",
+"name": "Chihy",
+"real": "Abbie (the researcher)",
+"type": "self",
+"place": "HSZ",
+"year": 2017,
+"major": "Anthropology; Interdisciplinary Program of Innovative Design and Entrepreneurship",
+"age": "20s",
+"tech": "Books and an early forum (Yahoo) in elementary school, Facebook in junior high, a smartphone in senior high, Instagram and YouTube at university",
+"privilege": "Family could pay for cram school in junior and senior high and tried to accept their children's thinking. A humble family, with no money to study abroad and no career connections, so education and information were the main route. Both parents came from the countryside.",
+"school": "National Tsing Hua University"
+},
+{
+"id": "PF-A",
+"name": "Public figure A",
+"real": "Ang Lee",
+"type": "public record",
+"place": "TNN",
+"year": 1973,
+"major": "Theatre and film",
+"age": "70s",
+"tech": "Pre-internet Taiwan: films, TV and print",
+"privilege": "Father was a high school principal; the family later supported study in the US",
+"school": "National Taiwan Academy of Arts"
+},
+{
+"id": "PF-B",
+"name": "Public figure B",
+"real": "Yo-Yo Ma",
+"type": "public record",
+"place": "NYC",
+"year": 1972,
+"major": "Anthropology",
+"age": "70s",
+"tech": "Pre-internet: records, TV, concert halls",
+"privilege": "Musical family; trained as a child prodigy from age four",
+"school": "Harvard University"
+},
+{
+"id": "PF-C",
+"name": "Public figure C",
+"real": "Jack Ma",
+"type": "public record",
+"place": "HGH",
+"year": 1984,
+"major": "English",
+"age": "60s",
+"tech": "Pre-internet China opening to foreign tourists; pocket radio",
+"privilege": "Humble family, no money or connections, so education was the main route",
+"school": "Hangzhou Teachers College"
+},
+{
+"id": "PF-D",
+"name": "Public figure D",
+"real": "Virgil Abloh",
+"type": "public record",
+"place": "RFD",
+"year": 1998,
+"major": "Civil engineering",
+"age": "Died 2021, age 41",
+"tech": "Late 1990s US: early home internet",
+"privilege": "Son of Ghanaian immigrants; first-generation college student",
+"school": "University of Wisconsin–Madison"
+},
+{
+"id": "PF-E",
+"name": "Public figure E",
+"real": "Simu Liu",
+"type": "public record",
+"place": "YYZ",
+"year": 2007,
+"major": "Business administration",
+"age": "30s",
+"tech": "Late 2000s: Facebook and early YouTube",
+"privilege": "Engineer parents; private secondary school",
+"school": "Ivey Business School, Western University"
+},
+{
+"id": "PF-F",
+"name": "Public figure F",
+"real": "Ali Abdaal",
+"type": "public record",
+"place": "GBR",
+"year": 2012,
+"major": "Medicine",
+"age": "30s",
+"tech": "Smartphones, YouTube and online forums",
+"privilege": "",
+"school": "Emmanuel College, University of Cambridge"
+},
+{
+"id": "PF-G",
+"name": "Public figure G",
+"real": "Douglas Coupland (Emily Carr, class of 1984)",
+"type": "public record",
+"place": "YVR",
+"year": 1980,
+"major": "Visual art and sculpture",
+"age": "60s",
+"tech": "Pre-internet: TV, magazines and print",
+"privilege": "Father a military medical officer who later opened a private practice in West Vancouver; mother a McGill graduate",
+"school": "Emily Carr College of Art and Design"
+},
+{
+"id": "IN01",
+"name": "Jindra",
+"real": "Interviewee (anonymous)",
+"type": "interviewed",
+"place": "YEG",
+"year": 2021,
+"major": "Art and Design",
+"age": "20s",
+"tech": "Weibo in junior high (no phone allowed); Weibo, Twitter and Instagram in senior high; online painting classes during the pandemic; Xiaohongshu and Twitter at university",
+"privilege": "Moved to Canada in grade 10. Her parents worried that studying art is expensive.",
+"school": "University of Alberta"
+},
+{
+"id": "IN02",
+"name": "Danaë",
+"real": "Interviewee (anonymous)",
+"type": "interviewed",
+"place": "MEX",
+"year": 2007,
+"major": "Architecture",
+"age": "30s",
+"tech": "Mid-2000s: TV makeover shows and early internet; a school interests test",
+"privilege": "Her parents were open-minded about the choice",
+"school": ""
+},
+{
+"id": "IN03",
+"name": "Yunith",
+"real": "Interviewee (anonymous)",
+"type": "interviewed",
+"place": "TPE",
+"year": 2020,
+"major": "Psychology",
+"age": "20s",
+"tech": "Late 2010s Taiwan: smartphones, TV variety shows and Japanese shows, algorithm-driven feeds",
+"privilege": "Her parents cared but never pushed; she knew of NTU from childhood and got in",
+"school": "National Taiwan University"
+},
+{
+"id": "IN04",
+"name": "Pontus",
+"real": "Interviewee (anonymous)",
+"type": "interviewed",
+"place": "IND",
+"year": 2019,
+"major": "Psychology",
+"school": "",
+"age": "20s",
+"tech": "Late 2010s US: smartphones and online career and salary information",
+"privilege": "Moved from Taiwan to the San Francisco Bay Area for high school; his family would not support him after graduation, so he had no fallback"
+},
+{
+"id": "IN05",
+"name": "Berenike",
+"real": "Interviewee (anonymous)",
+"type": "interviewed",
+"place": "DXB",
+"places": [
+"DXB",
+"YCD"
+],
+"year": 2018,
+"major": "Digital Media",
+"school": "Vancouver Island University",
+"age": "20s",
+"tech": "Late 2010s Dubai: Western TV, news and documentaries",
+"privilege": "Grew up in Dubai; her brother was already in Canada and her family could support studying abroad"
+}
+],
+"influences": [
+[
+"SE01",
+2006,
+"before",
+"relationship; environment",
+"Parents; Activities",
+"Parents took me to see plays and entered me in regional painting competitions and activities",
+[
+0,
+1,
+0,
+1
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"SE01",
+2007,
+"before",
+"relationship; information",
+"Relatives; Books",
+"My aunt gave me the coloured-pencil book set 《第一次畫色鉛筆就上色》 (Colour It Right the First Time)",
+[
+0,
+1,
+0,
+0
+],
+"sought",
+2,
+0,
+"I practised many of the exercises in that book on my own and became obsessed with colours and textures.",
+""
+],
+[
+"SE01",
+2009,
+"before",
+"relationship; environment",
+"Teacher; Activities",
+"School art teachers gave me chances to make ex libris prints and enter national competitions, where I placed well",
+[
+1,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+""
+],
+[
+"SE01",
+2012,
+"before",
+"relationship; information",
+"Teacher; Movie",
+"My English teacher showed the movie Miss Potter in class, which moved me to explore a creative career",
+[
+1,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"I drew a lot at that time and felt energized.",
+""
+],
+[
+"SE01",
+2014,
+"before",
+"self; information",
+"Filter; Books",
+"In junior high I read 《別把鑽石當玻璃珠》 (Don't Mistake Diamonds for Glass Beads) at Kingstone bookstore in my free time",
+[
+0,
+0,
+0,
+1
+],
+"sought",
+3,
+1,
+"I started to dream of studying abroad and becoming an animator.",
+""
+],
+[
+"SE01",
+2014,
+"before",
+"relationship; environment",
+"Parents; Class / course",
+"Started academic art training (watercolour, sketching, calligraphy) at an art studio for the art entrance exam",
+[
+1,
+0,
+0,
+1
+],
+"sought",
+1,
+0,
+"",
+""
+],
+[
+"SE01",
+2015,
+"near",
+"information; self",
+"Books; Preference",
+"Read a biography of Beatrix Potter, 《波特小姐和彼得兔的故事》",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+3,
+1,
+"I was inspired by her personality and life story.",
+""
+],
+[
+"SE01",
+2015,
+"near",
+"information; self",
+"Books; Preference",
+"Read 《人類大歷史》 (Sapiens), assigned reading for the winter break before senior high",
+[
+1,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"It opened my eyes to the history, present and future of humankind, and I became curious about social science.",
+""
+],
+[
+"SE01",
+2015,
+"near",
+"information; self",
+"Books; Religion",
+"In grade 10 found 《寫給未來的日記》 (Golden) at Eslite bookstore in my free time",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+3,
+1,
+"I was nearly 17, the main character's age, and had to choose a major. The line \"Tell me, what do you plan to do with your one wild and precious life?\" became my faith. It gave me the courage to live a life I like and to dream big, like studying abroad, even though I had no money, information or connections.",
+""
+],
+[
+"SE01",
+2016,
+"near",
+"information",
+"Social Media",
+"Inspired online by 詹雨安's blog and a YouTube video by Serene",
+[
+0,
+0,
+1,
+0
+],
+"pushed",
+3,
+1,
+"Serene's idea (跌跌撞撞，繼續做摯愛世界的人, \"stumbling along, keep being someone who loves the world\") moved me: mistakes and detours are fine, as long as you face the world sincerely and choose bravely. Looking back at 28, it also brought me hardship, but it made interdisciplinary learning normal for me.",
+""
+],
+[
+"SE01",
+2017,
+"decision",
+"environment; self",
+"Activities; Filter",
+"After an art university graduation show and a university fair, chose NTHU's interdisciplinary humanities and social sciences program",
+[
+1,
+0,
+1,
+0
+],
+"pushed",
+3,
+0,
+"After an art university's graduation show, I realised I still wanted more depth of thinking to tell a story well. NTHU let me study social science and art and design together, so I chose its interdisciplinary program and confirmed anthropology in my second year.",
+""
+],
+[
+"PF-A",
+1971,
+"before",
+"relationship",
+"Dad",
+"Father, a school principal, wanted him to earn a doctorate and become a scholar",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+0,
+"",
+"https://covid-19.chinadaily.com.cn/culture/2014-06/30/content_17620289_2.htm"
+],
+[
+"PF-A",
+1971,
+"before",
+"information",
+"Movie",
+"Became obsessed with movies in high school",
+[
+0,
+0,
+1,
+0
+],
+"sought",
+2,
+0,
+"",
+"https://praemiumimperiale.org/en/laureate/lee"
+],
+[
+"PF-A",
+1972,
+"near",
+"environment",
+"Exam / admissions",
+"Failed the joint university entrance exam twice, choking on the math section",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"",
+"https://cupblog.org/?p=26375"
+],
+[
+"PF-A",
+1973,
+"decision",
+"relationship",
+"Dad",
+"Father accepted the arts school on condition he study abroad afterwards",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+"https://www.backstage.com/news/director-lee-struggled-at-home-in-taiwan/"
+],
+[
+"PF-A",
+1974,
+"after",
+"self",
+"Preference",
+"At the arts academy he found his place in theater",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"Theater was where I belonged.",
+"https://praemiumimperiale.org/en/laureate/lee"
+],
+[
+"PF-B",
+1959,
+"before",
+"relationship",
+"Dad",
+"Began studying cello with his father at age four",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+0,
+"",
+"https://wikiwand.com/en/articles/Yo-Yo_Ma"
+],
+[
+"PF-B",
+1971,
+"near",
+"self",
+"Filter",
+"Chose Harvard over a music conservatory because he felt not ready for the profession",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"I knew I wasn't mature enough to do anything in music.",
+"https://api.thecrimson.com/article/2009/2/12/yo-yo-ma-goes-beyond-the-music"
+],
+[
+"PF-B",
+1974,
+"after",
+"relationship",
+"Peers",
+"Played in Harvard student orchestras and opera groups and found a community",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+1,
+0,
+"I actually discovered college as a community.",
+"https://thecrimson.com/article/2001/6/5/college-taught-ma-to-play-his"
+],
+[
+"PF-C",
+1976,
+"before",
+"information",
+"Multi Media (except Social Media)",
+"At 12 bought a pocket radio and listened to English radio stations",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+2,
+0,
+"",
+"https://en.wikipedia.org/wiki/Jack_Ma"
+],
+[
+"PF-C",
+1976,
+"before",
+"self",
+"Preference",
+"Rode his bike to the Hangzhou International Hotel for years to practise English with tourists",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+"https://en.wikipedia.org/wiki/Jack_Ma"
+],
+[
+"PF-C",
+1980,
+"before",
+"relationship",
+"Close Friend",
+"Met Ken Morley's Australian family while guiding tourists; they became pen pals",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+2,
+0,
+"",
+"https://en.wikipedia.org/wiki/Jack_Ma"
+],
+[
+"PF-C",
+1983,
+"near",
+"environment",
+"Exam / admissions",
+"Failed the gaokao twice (weak in math) before admission on the third try",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+0,
+"",
+"https://en.wikipedia.org/wiki/Jack_Ma"
+],
+[
+"PF-D",
+1998,
+"near",
+"relationship",
+"Parents",
+"Parents saw engineering as a reliable prospect",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"",
+"https://clipsheet.strategiccommunication.wisc.edu/?p=210259"
+],
+[
+"PF-D",
+1998,
+"near",
+"environment",
+"Exam / admissions",
+"Missed the University of Illinois engineering deadline, so applied to Wisconsin",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book"
+],
+[
+"PF-D",
+2000,
+"after",
+"environment",
+"Class / course",
+"Took his first art history class at Wisconsin",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book"
+],
+[
+"PF-D",
+2002,
+"after",
+"self",
+"Preference",
+"Saw architecture as a bridge between engineering and emotive forms",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"Architecture would be my bridge.",
+"https://www.wallpaper.com/architecture/before-he-was-a-fashion-supernova-virgil-abloh-was-an-architecture-student-heres-how-it-shaped-him"
+],
+[
+"PF-D",
+2004,
+"after",
+"environment",
+"Class / course",
+"A Rem Koolhaas building going up on the IIT campus sparked his interest in fashion",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+"https://en.wikipedia.com/wiki/Virgil_Abloh"
+],
+[
+"PF-E",
+1995,
+"before",
+"relationship",
+"Parents",
+"Parents hothoused him in maths and set extra homework, including scientists' biographies",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+"https://en.wikipedia.org/wiki/Simu_Liu"
+],
+[
+"PF-E",
+2006,
+"before",
+"self",
+"Preference",
+"More interested in school talent shows and sports than in studies",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+],
+[
+"PF-E",
+2007,
+"near",
+"relationship",
+"Parents",
+"Followed his parents' advice to study business for a well-paid job",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"",
+"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+],
+[
+"PF-E",
+2008,
+"after",
+"self",
+"Preference",
+"Joined a hip hop dance team at university",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+],
+[
+"PF-F",
+2011,
+"near",
+"self",
+"Preference",
+"Decided to study medicine at a young age",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+"https://rosetta.to/u/aliabdaal/why-i-left-medicine-and-why-i-m-going-back"
+],
+[
+"PF-F",
+2011,
+"near",
+"self",
+"Filter",
+"Weighed computer science, but saw medicine plus coding as a more marketable mix",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+"https://rosetta.to/u/aliabdaal/answering-personal-questions-50k-subs-q-a"
+],
+[
+"PF-F",
+2017,
+"after",
+"information",
+"Social Media",
+"Started a YouTube channel as a student, making videos for medical school applicants",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+"https://aliabdaal.com/?p=2619"
+],
+[
+"PF-G",
+1979,
+"before",
+"environment",
+"Activities",
+"Competed in the Physics Olympics in high school, building bridges out of spaghetti",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+],
+[
+"PF-G",
+1979,
+"near",
+"relationship; self",
+"Dad; Filter",
+"Went to McGill to study physics, intending to follow his father into the sciences",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+0,
+"",
+"https://www.wikiwand.com/en/articles/Douglas_Coupland"
+],
+[
+"PF-G",
+1980,
+"near",
+"self",
+"Filter",
+"Did a year of physics at McGill, did not like it, and left",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+0,
+"",
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+],
+[
+"PF-G",
+1980,
+"decision",
+"relationship",
+"Teacher",
+"A chance meeting with his old high school art teacher led him to the new Emily Carr College of Art and Design",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"It was sort of an accident—it really was.",
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+],
+[
+"PF-G",
+1980,
+"after",
+"self",
+"Preference",
+"At art school he was drawn to installation art straight away",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"Immediately gravitated to the installation as my preferred art form.",
+"https://www.artforum.com/columns/douglas-coupland-speaks-about-his-survey-at-the-vancouver-art-gallery-221016/"
+],
+[
+"PF-G",
+1981,
+"after",
+"self",
+"Preference",
+"Found Emily Carr the one place he felt completely at home",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"The one place I've felt truly, totally at home.",
+"https://en.wikipedia.org/wiki/Douglas_Coupland"
+],
+[
+"IN01",
+2008,
+"before",
+"information; self",
+"Books; Preference",
+"In elementary school she loved illustration books, manga and Hatsune Miku, and has liked art for as long as she can remember",
+[
+0,
+0,
+1,
+0
+],
+"sought",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2010,
+"before",
+"environment; relationship",
+"Activities; Parents",
+"Sat in on an art class in elementary school, but her parents didn't think it was a good idea",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2015,
+"before",
+"information; self",
+"Social Media; Preference",
+"In junior and senior high she searched online for art and design, followed illustrators, studied game screen design and looked at what these careers could become",
+[
+0,
+0,
+1,
+1
+],
+"sought",
+2,
+1,
+"",
+""
+],
+[
+"IN01",
+2015,
+"before",
+"relationship",
+"Parents",
+"Her parents were negative about art and design; she wanted to join an art class, but they wouldn't let her",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2018,
+"before",
+"environment",
+"Class / course",
+"After moving to Canada in grade 10, she had few chances to study art, at most a summer painting class",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN01",
+2020,
+"before",
+"environment; information",
+"Class / course; Social Media",
+"During the pandemic in grade 12 she took online painting classes, which she found through social media",
+[
+1,
+1,
+1,
+1
+],
+"sought",
+1,
+1,
+"",
+""
+],
+[
+"IN01",
+2020,
+"near",
+"relationship",
+"Parents",
+"Her parents wanted her to study economics; after many talks they still disagreed, worried that art is expensive",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"",
+""
+],
+[
+"IN01",
+2021,
+"near",
+"environment; self",
+"Class / course; Filter",
+"A first-year foundation art course, taken as an elective, made her feel she should transfer",
+[
+1,
+0,
+0,
+0
+],
+"sought",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2021,
+"near",
+"self",
+"Preference",
+"Her sense of autonomy grew and she began to decide for herself",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2021,
+"decision",
+"self; environment",
+"Preference; Class / course",
+"Transferred from economics to Art and Design in the Faculty of Arts at the University of Alberta, moving her credits across",
+[
+1,
+0,
+0,
+0
+],
+"sought",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2021,
+"decision",
+"environment",
+"Class / course",
+"Chose a Bachelor of Arts over a BFA or design degree because it needed no portfolio",
+[
+1,
+1,
+1,
+1
+],
+"",
+1,
+1,
+"",
+""
+],
+[
+"IN01",
+2022,
+"after",
+"information",
+"Social Media",
+"At university, Xiaohongshu and Twitter became sources for serious career development",
+[
+0,
+0,
+1,
+1
+],
+"sought",
+2,
+0,
+"",
+""
+],
+[
+"IN01",
+2025,
+"after",
+"relationship",
+"Parents",
+"Came to see her parents as anxious rather than controlling; once she had a direction, they were reassured",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"My parents weren't trying to control me; they were anxious and worried, and children worry along with them. When a child has her own direction, there's an anchor.",
+""
+],
+[
+"IN01",
+2025,
+"after",
+"environment",
+"Exam / admissions",
+"Applying to graduate school went much more smoothly",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN02",
+1996,
+"before",
+"self",
+"Preference",
+"Loved to draw as a kid",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+""
+],
+[
+"IN02",
+2002,
+"before",
+"self",
+"Preference",
+"At school she was good at music and creative work",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN02",
+2003,
+"before",
+"information",
+"Movie",
+"At 12–13 she watched Extreme Makeover: Home Edition, where a team builds a house for a family in need in one week; it planted the idea",
+[
+1,
+0,
+1,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN02",
+2006,
+"near",
+"environment",
+"Exam / admissions",
+"A high school interests test ranked architecture first, then illustrator, then writer",
+[
+1,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"",
+""
+],
+[
+"IN02",
+2007,
+"near",
+"self",
+"Preference",
+"Interested in practical work and in sport",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN02",
+2007,
+"near",
+"self",
+"Preference; Filter",
+"Weighed industrial design against architecture and chose architecture as the broader field with a wider foundation",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+""
+],
+[
+"IN02",
+2007,
+"near",
+"relationship",
+"Parents",
+"Her parents were open-minded about her choice",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+""
+],
+[
+"IN02",
+2007,
+"decision",
+"self",
+"Filter",
+"Chose to study architecture (2007–2008)",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN03",
+2013,
+"before",
+"relationship",
+"Parents",
+"In grades 5–6 she set a childhood goal of a school her parents had told her about; they cared but never pushed",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"IN03",
+2018,
+"near",
+"self; information",
+"Preference; Movie",
+"Between grades 10 and 11, a variety show about mind-reading and the Japanese show Arashi ni Shiyagare made her curious about observing people",
+[
+1,
+0,
+1,
+0
+],
+"sought",
+2,
+0,
+"",
+""
+],
+[
+"IN03",
+2019,
+"near",
+"environment",
+"Social Prestige",
+"Knew from childhood that National Taiwan University was very good, got in smoothly, and aimed for a department others respect",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"IN03",
+2019,
+"near",
+"relationship",
+"Dad",
+"Her dad asked whether she wanted to study medicine, but it had little influence",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"IN03",
+2019,
+"near",
+"information; self",
+"Algorithms; Preference",
+"Felt doing art and design in Taiwan is very hard, so looked into combining it with her field, believed she could train in art and design on her own, joined clubs, and found that psychology doesn't have to mean counselling",
+[
+0,
+0,
+1,
+1
+],
+"sought",
+3,
+1,
+"",
+""
+],
+[
+"IN03",
+2019,
+"near",
+"self",
+"Filter",
+"In grade 12, choosing her environment carefully had a big influence",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN03",
+2020,
+"decision",
+"self",
+"Preference",
+"Chose psychology at National Taiwan University, with no plan to become a counsellor",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN03",
+2021,
+"after",
+"environment",
+"Class / course",
+"First-year exams meant memorising texts; she didn't want psychology to become a narrow profession, but valued it as training in logical thinking",
+[
+1,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2008,
+"before",
+"self",
+"Preference",
+"In elementary school he liked hearing about other people's choices and stories, new experiences and deep conversations",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN04",
+2016,
+"near",
+"relationship",
+"Peers",
+"In grade 10, a friend he chatted with liked psychology",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"I had just come to the US and didn't have many friends. My friends in Taiwan had this interest, and it felt cool that we could work toward the same goal. I'm not good at setting goals, but the people I met in junior high are important in my life.",
+""
+],
+[
+"IN04",
+2016,
+"near",
+"relationship",
+"Dad",
+"His dad is cautious: even at rock-paper-scissors he's afraid to lose and won't gamble",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2018,
+"near",
+"self",
+"Preference",
+"In his senior year he hesitated between becoming an animal-assisted counsellor and the veterinary route",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2018,
+"near",
+"information",
+"Job / Work",
+"Found that vet training costs more, and vets work harder but earn less than doctors",
+[
+0,
+1,
+1,
+1
+],
+"sought",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2018,
+"near",
+"information",
+"Job / Work",
+"Looked up psychologists' salaries and the choice between prescribing and specialising, and planned to take the prescribing route at university",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2018,
+"near",
+"self",
+"Preference",
+"Believed psychologists could prescribe medication, and was interested in counselling",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2019,
+"decision",
+"self",
+"Filter",
+"Chose psychology at a university in Indiana, and felt quite sure at the time",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2020,
+"after",
+"self",
+"Preference",
+"In first year, caring for the animals at a wolf park felt very rewarding",
+[
+0,
+0,
+0,
+0
+],
+"sought",
+1,
+0,
+"",
+""
+],
+[
+"IN04",
+2021,
+"after",
+"environment; information",
+"Class / course; Job / Work",
+"In spring of year 2, the last chance to switch, he moved to computer science: he cared about having a good life, felt counselling is about the process of release rather than results, and could only bear listening to certain people",
+[
+1,
+1,
+1,
+1
+],
+"sought",
+3,
+1,
+"",
+""
+],
+[
+"IN04",
+2021,
+"after",
+"relationship",
+"Parents",
+"Without a good income, and with no family support after graduation, he had no fallback",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+2,
+0,
+"I didn't hold on to my dream; I chose for a living. Dreams are cool.",
+""
+],
+[
+"IN05",
+2008,
+"before",
+"self",
+"Preference",
+"Growing up, she liked creative things and showing her creativity",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+],
+[
+"IN05",
+2016,
+"before",
+"environment; self",
+"Class / course; Preference",
+"Hesitated between interior design, which needed maths she didn't like, and animal science, where she couldn't show creativity, and felt confused",
+[
+1,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN05",
+2016,
+"near",
+"information",
+"Movie",
+"Grew up on exciting Western media: news, and a TV documentary about Canada's different provinces that her dad watched for a short time, which she really liked",
+[
+1,
+0,
+1,
+0
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"IN05",
+2016,
+"near",
+"relationship",
+"Relatives",
+"Canada became an option in grade 10 because her older sister hadn't studied abroad",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+1,
+0,
+"",
+""
+],
+[
+"IN05",
+2017,
+"near",
+"relationship; relationship",
+"Parents; Relatives",
+"Her parents suggested Canada, since her brother was already there",
+[
+0,
+0,
+0,
+0
+],
+"pushed",
+3,
+1,
+"My parents told me I may choose Canada; my brother is already in Canada, maybe you should go there.",
+""
+],
+[
+"IN05",
+2017,
+"near",
+"self",
+"Filter",
+"Weighed three options in three countries, staying in Dubai, Malaysia or Canada, using her parents' suggestions and her own trip to Malaysia",
+[
+0,
+0,
+0,
+0
+],
+"",
+1,
+0,
+"",
+""
+],
+[
+"IN05",
+2017,
+"near",
+"self",
+"Preference",
+"In the end she liked Canada more",
+[
+0,
+0,
+0,
+0
+],
+"",
+3,
+1,
+"",
+""
+],
+[
+"IN05",
+2018,
+"decision",
+"self",
+"Preference",
+"Chose Digital Media at Vancouver Island University in Canada",
+[
+0,
+0,
+0,
+0
+],
+"",
+2,
+0,
+"",
+""
+]
+],
+"jobs": [
+[
+"SE01",
+2021,
+"Startup sole product designer"
+],
+[
+"SE01",
+2023,
+"Mid-size company UX/UI designer"
+],
+[
+"PF-A",
+1984,
+"Stay-at-home father writing screenplays"
+],
+[
+"PF-A",
+1991,
+"Feature film director"
+],
+[
+"PF-B",
+1976,
+"Concert cellist"
+],
+[
+"PF-B",
+1998,
+"Founder, Silk Road Project"
+],
+[
+"PF-C",
+1988,
+"English lecturer, Hangzhou Dianzi University"
+],
+[
+"PF-C",
+1995,
+"Founder, China Pages"
+],
+[
+"PF-C",
+1999,
+"Co-founder, Alibaba"
+],
+[
+"PF-D",
+2009,
+"Intern at Fendi in Rome"
+],
+[
+"PF-D",
+2012,
+"Founder, Off-White"
+],
+[
+"PF-D",
+2018,
+"Artistic director of menswear, Louis Vuitton"
+],
+[
+"PF-E",
+2011,
+"Accountant, Deloitte"
+],
+[
+"PF-E",
+2012,
+"Background extra and stunt performer"
+],
+[
+"PF-E",
+2016,
+"Actor, Kim's Convenience"
+],
+[
+"PF-F",
+2018,
+"Junior doctor, Addenbrooke's Hospital"
+],
+[
+"PF-F",
+2020,
+"Full-time YouTuber, entrepreneur and author"
+],
+[
+"PF-G",
+1984,
+"Sculptor in Europe and Japan"
+],
+[
+"PF-G",
+1991,
+"Novelist (Generation X)"
+],
+[
+"PF-G",
+2000,
+"Visual artist again, alongside writing"
+],
+[
+"IN02",
+2012,
+"Architect, for about a decade"
+],
+[
+"IN02",
+2026,
+"Moving into UX design and art"
+],
+[
+"IN03",
+2024,
+"Designer at a startup"
+],
+[
+"IN03",
+2025,
+"Working holiday in Japan"
+],
+[
+"IN03",
+2026,
+"Master of Design in Interaction Design, ECUAD"
+],
+[
+"IN04",
+2023,
+"Software engineer"
+],
+[
+"IN05",
+2026,
+"Graduate study at ECUAD"
+],
+[
+"IN05",
+2026,
+"Model, in her spare time"
+]
+]
+}
