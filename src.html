@@ -384,7 +384,7 @@ function drawRegion(){ { const eo=ymode==='source'; $('erow').hidden=!eo; }
   $('rTitle').textContent=R.c; $('rSub').hidden=true;
   const firsts=R.ps.map(p=>d3.min(infl.filter(i=>i.pid===p.id),i=>i.year)??p.year-5);
   const x0=Math.floor((d3.min(firsts)-4)/10)*10, x1=Math.ceil((d3.max(R.ps,p=>p.year)+6)/10)*10;
-  const m={l:W<520?24:118,r:W<520?24:150,t:30,b:40};
+  const m={l:W<520?24:154,r:W<520?24:150,t:30,b:40};
   const xb=d3.scaleLinear([x0,x1],[m.l,W-m.r]); const x=zT.rescaleX(xb);
   zoomer.extent([[m.l,0],[W-m.r,H]]).translateExtent([[m.l,0],[W-m.r,H]]);
   const lineM=d3.line().curve(d3.curveMonotoneX);
@@ -409,8 +409,10 @@ function drawRegion(){ { const eo=ymode==='source'; $('erow').hidden=!eo; }
       const ka=tally.length?tally[0][0]:pts[pts.length-1][2]; const lx=pts[pts.length-1][0]; pts.push([Math.max(lx+20,x(p.year)),yv(AV[ka]),null]); }
     return {p,pts,skip:0};});
   const decades=x.ticks(Math.max(4,Math.round((W-m.l-m.r)/110))).filter(Number.isInteger).filter(d=>x(d)>=m.l-1&&x(d)<=W-m.r+1);
+  /* each actor's share of everything the people on this page remember from before their choice */
+  const mem=infl.filter(d=>d.timing!=='after'&&R.ps.some(p=>p.id===d.pid)), sh=shares(mem), share=a=>mem.length<FEW?'':`<tspan fill="#f1ece6" fill-opacity="1" font-weight="500">${sh.pc[sh.ks.indexOf(a)]}%</tspan><tspan dx="7">`;
   const AX=[['information','Information'],['self','Self'],['environment','Circumstance'],['relationship','Relationship']];
-  let s=ymode==='build'?`<g>${[0,.5,1].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${yc(v)}" y2="${yc(v)}" stroke="#c9b8a8" stroke-opacity=".12" stroke-dasharray="2 6"/>`+(W<520?'':`<text x="${m.l-14}" y="${yc(v)+4}" text-anchor="end" font-size="12" fill="#a8a19a">${v?v*100+'%':'Start'}</text>`)).join('')}${W<520?'':`<text x="${m.l-14}" y="${yc(.25)+4}" text-anchor="end" font-size="12" fill="#a8a19a" font-style="italic">Influence</text><text x="${m.l-14}" y="${yc(.25)+20}" text-anchor="end" font-size="12" fill="#a8a19a" font-style="italic">so far</text>`}</g>`:`<g>${AX.map(([a,n])=>`<line x1="${m.l}" x2="${W-m.r}" y1="${yv(AV[a])}" y2="${yv(AV[a])}" stroke="${ACTC[a]}" stroke-opacity=".14" stroke-dasharray="2 6"/>`+(W<520?'':`<text x="${m.l-14}" y="${yv(AV[a])+4}" text-anchor="end" font-size="12" fill="${ACTC[a]}" fill-opacity=".8">${n}</text>`)).join('')}</g>`;
+  let s=ymode==='build'?`<g>${[0,.5,1].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${yc(v)}" y2="${yc(v)}" stroke="#c9b8a8" stroke-opacity=".12" stroke-dasharray="2 6"/>`+(W<520?'':`<text x="${m.l-14}" y="${yc(v)+4}" text-anchor="end" font-size="12" fill="#a8a19a">${v?v*100+'%':'Start'}</text>`)).join('')}${W<520?'':`<text x="${m.l-14}" y="${yc(.25)+4}" text-anchor="end" font-size="12" fill="#a8a19a" font-style="italic">Influence</text><text x="${m.l-14}" y="${yc(.25)+20}" text-anchor="end" font-size="12" fill="#a8a19a" font-style="italic">so far</text>`}</g>`:`<g>${AX.map(([a,n])=>`<line x1="${m.l}" x2="${W-m.r}" y1="${yv(AV[a])}" y2="${yv(AV[a])}" stroke="${ACTC[a]}" stroke-opacity=".14" stroke-dasharray="2 6"/>`+(W<520?'':`<text x="${m.l-14}" y="${yv(AV[a])+4}" text-anchor="end" font-size="12" fill="${ACTC[a]}" fill-opacity=".8">${share(a)}${n}${share(a)?'</tspan>':''}</text>`)).join('')}</g>`;
   s+=`<g>${decades.map(d=>`<text x="${x(d)}" y="${H-m.b+28}" text-anchor="middle" font-size="13" fill="#a8a19a">${d}</text><line x1="${x(d)}" x2="${x(d)}" y1="${m.t}" y2="${H-m.b}" stroke="#2a2826"/>`).join('')}</g>`;
   s+=`<defs><linearGradient id="fadeX" gradientUnits="userSpaceOnUse" x1="0" x2="${W}"><stop offset="0" stop-color="#c9b8a8" stop-opacity="0"/><stop offset=".18" stop-color="#c9b8a8"/><stop offset=".82" stop-color="#c9b8a8"/><stop offset="1" stop-color="#c9b8a8" stop-opacity="0"/></linearGradient></defs><g id="atm" pointer-events="none">${atmos.map(a=>`<path fill="none" stroke="url(#fadeX)" stroke-opacity="${a.op.toFixed(2)}" stroke-width="${a.w.toFixed(2)}" stroke-linecap="round"/>`).join('')}</g>`;
   s+=`<clipPath id="plotclip"><rect x="${m.l-6}" y="0" width="${W-m.l+6}" height="${H}"/></clipPath><linearGradient id="revealG" gradientUnits="userSpaceOnUse" x1="${W+200}" x2="${W+400}" y1="0" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="reveal" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="url(#revealG)"/></mask><g clip-path="url(#plotclip)"><g mask="url(#reveal)">`;
@@ -435,7 +437,7 @@ function drawRegion(){ { const eo=ymode==='source'; $('erow').hidden=!eo; }
   $('lsvg').classList.toggle('endsonly',ymode==='source'&&$('endsOnly').checked);
   $('znote').innerHTML=ymode==='build'
     ? 'Each line rises as influences add up, weighted by importance, until it reaches <b>100%</b> in the year of the choice. The <b>bright dot</b> marks the decision.'
-    : 'Each <b>dot</b> is a moment that shaped the choice, placed on the actor it came from: <b>Information</b> (books, media, algorithms), <b>Self</b> (preference, filters, beliefs), <b>Circumstance</b> (school, exams, activities, prestige) or <b>Relationship</b> (family, teachers, friends). The <b>bright dot</b> marks the decision. It rests on the actor behind most of that person\'s key influences.';
+    : 'Each <b>dot</b> is a moment that shaped the choice, placed on the actor it came from: <b>Information</b> (books, media, algorithms), <b>Self</b> (preference, filters, beliefs), <b>Circumstance</b> (school, exams, activities, prestige) or <b>Relationship</b> (family, teachers, friends). The <b>bright dot</b> marks the decision. It rests on the actor behind most of that person\'s key influences.'+(W<520?'':mem.length<FEW?' With so few moments here, no percentages are shown.':` The <b>percentages</b> add up every moment before the choice ${R.ps.length===1?'for the one person':`for all ${R.ps.length} people`} here, weighted by importance.`);
   { const placed=[]; $('lsvg').querySelectorAll('.rl').forEach(g=>{ const ts=[...g.querySelectorAll('text')]; if(!ts.length) return; let dy=0, bb;
       const box=()=>{const r=ts.map(t=>t.getBBox()); return {x0:Math.min(...r.map(b=>b.x)),x1:Math.max(...r.map(b=>b.x+b.width)),y0:Math.min(...r.map(b=>b.y))+dy,y1:Math.max(...r.map(b=>b.y+b.height))+dy};};
       for(let k=0;k<12;k++){ bb=box(); if(!placed.some(p=>bb.x0<p.x1&&bb.x1>p.x0&&bb.y0<p.y1&&bb.y1>p.y0)) break; dy+=14; }
@@ -471,22 +473,21 @@ const SENDW = ['school','government','a KOL','an institution'];
 function how(d){ const w=SENDW.filter((s,k)=>d.send[k]), by=w.length>1?w.slice(0,-1).join(', ')+' and '+w[w.length-1]:w[0];
   const a=d.arrival==='sought'?'Sought out':d.arrival==='pushed'?'Arrived':'';
   return by?`${a||'Came'} through ${by}`:a; }
-/* the moment that is open first: a key influence, with a quote if there is one,
-   then the most important, then the closest to the choice; a tie is drawn at random */
-function firstOpen(ms){ let c=ms.filter(d=>d.timing!=='after'); if(c.some(d=>d.key)) c=c.filter(d=>d.key);
-  if(c.some(d=>d.quote)) c=c.filter(d=>d.quote);
-  for(const f of [d=>d.imp||0,d=>d.year]){ const top=Math.max(...c.map(f)); c=c.filter(d=>f(d)===top); }
-  return c[Math.floor(Math.random()*c.length)]; }
+/* the moment that is open first: the earliest key influence before the choice.
+   Without one, the earliest of the most important moments */
+function firstOpen(ms){ const c=ms.filter(d=>d.timing!=='after').sort((a,b)=>a.year-b.year), top=Math.max(...c.map(d=>d.imp||0));
+  return c.find(d=>d.key)||c.find(d=>(d.imp||0)===top); }
 /* the legend doubles as the mix of the four influences before the choice.
    A moment counts by its importance (1 to 3) and is split evenly between its actors.
    With fewer than FEW moments a percentage would mislead, so each moment is shown as one dot instead */
 const FEW=5;
-function mix(p,ms){ const ks=Object.keys(ACTC), w=ks.map(()=>0), c=ks.map(()=>0);
+function shares(ms){ const ks=Object.keys(ACTC), w=ks.map(()=>0), c=ks.map(()=>0);
   ms.forEach(d=>{ const as=d.actors.filter(a=>ks.includes(a)); as.forEach(a=>{ const k=ks.indexOf(a); w[k]+=(d.imp||1)/as.length; c[k]++; }); });
-  const n=ms.length, sum=w.reduce((a,b)=>a+b,0), many=n>=FEW, row=(k,mark,val)=>`<li${c[k]?'':' class="none"'}>${mark}${ACTN[ks[k]]}${val}</li>`, dot=k=>`<i style="background:${ACTC[ks[k]]}"></i>`;
-  if(!many) return `<div class="mix few"><small>${n} moment${n===1?'':'s'} on record before the choice</small><ul class="leg">${ks.map((_,k)=>row(k,`<span class="dots" aria-hidden="true">${dot(k).repeat(c[k]||1)}</span>`,`<span class="sr">${c[k]}</span>`)).join('')}</ul></div>`;
+  const sum=w.reduce((a,b)=>a+b,0)||1;
   /* plain rounding, so equal shares read as equal; the four can add up to 99 or 101 */
-  const pc=w.map(v=>Math.round(v/sum*100));
+  return {ks,w,c,pc:w.map(v=>Math.round(v/sum*100))}; }
+function mix(p,ms){ const {ks,w,c,pc}=shares(ms), n=ms.length, many=n>=FEW, row=(k,mark,val)=>`<li${c[k]?'':' class="none"'}>${mark}${ACTN[ks[k]]}${val}</li>`, dot=k=>`<i style="background:${ACTC[ks[k]]}"></i>`;
+  if(!many) return `<div class="mix few"><small>${n} moment${n===1?'':'s'} on record before the choice</small><ul class="leg">${ks.map((_,k)=>row(k,`<span class="dots" aria-hidden="true">${dot(k).repeat(c[k]||1)}</span>`,`<span class="sr">${c[k]}</span>`)).join('')}</ul></div>`;
   return `<div class="mix"><small>What shaped the choice, as ${esc(p.name)} remembers it</small><div class="mixbar" aria-hidden="true">${ks.map((a,k)=>w[k]?`<i style="--n:${w[k]};--c:${ACTC[a]}"></i>`:'').join('')}</div><ul class="leg">${ks.map((_,k)=>row(k,dot(k),` <b>${pc[k]}%</b>`)).join('')}</ul></div>`; }
 let openMo=null, moList=[];
 let fromR=null; /* the region page the reader came through, so the region name goes back there */
