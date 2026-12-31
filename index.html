@@ -133,7 +133,17 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .origin{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:12px}
 #pMeta{gap:4px 20px;align-self:auto}
 #pMeta b{color:rgba(241,236,230,.88)}
-.phead .facts .leg{gap:8px 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.mix{width:100%;max-width:560px}
+.mix small{display:block;font-size:13px;line-height:18px}
+.mixbar{display:flex;gap:3px;height:6px;margin:10px 0 12px}
+.mixbar i{flex:var(--n) 1 0;min-width:4px;border-radius:3px;background:var(--c)}
+.mix .leg{margin:0;gap:8px 20px}
+.mix ul{list-style:none;padding:0}.mix li{display:inline-flex;gap:6px;align-items:center}
+.mix li b{font-variant-numeric:tabular-nums}
+.mix li.none{opacity:.55}.mix li.none i{background:none!important;border:1px solid var(--mute)}
+.mix .dots{display:inline-flex;gap:3px}
+.mix.few .leg{margin-top:10px}
 .facts{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mute);font-size:13px;align-self:end}
 .facts b{color:var(--ink);font-weight:500}
 .person>*{flex:none}
@@ -468,6 +478,17 @@ function firstOpen(ms){ let c=ms.filter(d=>d.timing!=='after'); if(c.some(d=>d.k
   if(c.some(d=>d.quote)) c=c.filter(d=>d.quote);
   for(const f of [d=>d.imp||0,d=>d.year]){ const top=Math.max(...c.map(f)); c=c.filter(d=>f(d)===top); }
   return c[Math.floor(Math.random()*c.length)]; }
+/* the legend doubles as the mix of the four influences before the choice.
+   A moment counts by its importance (1 to 3) and is split evenly between its actors.
+   With fewer than FEW moments a percentage would mislead, so each moment is shown as one dot instead */
+const FEW=5;
+function mix(p,ms){ const ks=Object.keys(ACTC), w=ks.map(()=>0), c=ks.map(()=>0);
+  ms.forEach(d=>{ const as=d.actors.filter(a=>ks.includes(a)); as.forEach(a=>{ const k=ks.indexOf(a); w[k]+=(d.imp||1)/as.length; c[k]++; }); });
+  const n=ms.length, sum=w.reduce((a,b)=>a+b,0), many=n>=FEW, row=(k,mark,val)=>`<li${c[k]?'':' class="none"'}>${mark}${ACTN[ks[k]]}${val}</li>`, dot=k=>`<i style="background:${ACTC[ks[k]]}"></i>`;
+  if(!many) return `<div class="mix few"><small>${n} moment${n===1?'':'s'} on record before the choice</small><ul class="leg">${ks.map((_,k)=>row(k,`<span class="dots" aria-hidden="true">${dot(k).repeat(c[k]||1)}</span>`,`<span class="sr">${c[k]}</span>`)).join('')}</ul></div>`;
+  /* plain rounding, so equal shares read as equal; the four can add up to 99 or 101 */
+  const pc=w.map(v=>Math.round(v/sum*100));
+  return `<div class="mix"><small>What shaped the choice, as ${esc(p.name)} remembers it</small><div class="mixbar" aria-hidden="true">${ks.map((a,k)=>w[k]?`<i style="--n:${w[k]};--c:${ACTC[a]}"></i>`:'').join('')}</div><ul class="leg">${ks.map((_,k)=>row(k,dot(k),` <b>${pc[k]}%</b>`)).join('')}</ul></div>`; }
 let openMo=null, moList=[];
 let fromR=null; /* the region page the reader came through, so the region name goes back there */
 function drawPerson(){ const p=route.p, up=fromR!==EARTH&&fromR?.ps.includes(p)?fromR:byCountry.find(r=>r.c===p.pl.country), my=infl.filter(d=>d.pid===p.id), jb=jobs.filter(j=>j.pid===p.id);
@@ -475,7 +496,7 @@ function drawPerson(){ const p=route.p, up=fromR!==EARTH&&fromR?.ps.includes(p)?
   $('pTitle').textContent=p.name;
   $('pSub').textContent=`Chose ${p.major}${p.school?' at '+p.school:''} in ${p.year}`;
   $('pMeta').innerHTML=`<span>Age today <b>${esc(p.age)}</b></span><span>Data <b>${esc(p.type)}</b></span>`;
-  $('pFacts').innerHTML=`<span class="leg" style="margin:0">${Object.keys(ACTC).map(a=>`<span><i style="background:${ACTC[a]}"></i>${ACTN[a]}</span>`).join('')}</span>`;
+  $('pFacts').innerHTML=mix(p,my.filter(d=>d.timing!=='after'));
   moList=PH.flatMap(ph=>my.filter(d=>d.timing===ph).sort((a,b)=>a.year-b.year)); openMo=firstOpen(moList);
   let yr=null;
   const year=y=>{ const same=y===yr; yr=y; return `<span class="y">${same?'':y}</span>`; };
