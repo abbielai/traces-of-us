@@ -140,10 +140,10 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 /* person page: the braid on top, one quiet word per moment, one open at a time */
 .track{position:relative;overflow-x:auto;overflow-y:hidden;padding:20px max(2vw,16px) 12px;scrollbar-color:var(--line) transparent}
 .lane{position:relative;width:max-content;min-width:100%}
-.braid{position:absolute;left:0;top:0;height:190px;pointer-events:none;overflow:visible}
+.braid{position:absolute;left:0;top:0;height:140px;pointer-events:none;overflow:visible}
 .braid .halo{animation:halo 3.6s ease-in-out infinite}
 @keyframes halo{50%{opacity:.55}}
-.row{display:flex;list-style:none;margin:0;padding:198px 0 0}
+.row{display:flex;list-style:none;margin:0;padding:148px 0 0}
 .mo{position:relative;flex:none;width:var(--step);padding-right:8px}
 .mo.end{width:calc(var(--step)*1.4)}
 .mo.jb{width:calc(var(--step)*1.25)}
@@ -155,7 +155,9 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .end .w{font-size:25px;color:var(--ink)}
 .jb .w{font:400 13px/1.5 Inter,sans-serif;color:var(--mute)}
 .md{display:none}
-.det{position:absolute;top:100%;margin-top:36px;width:min(448px,calc(100vw - 2*max(2vw,16px) - 16px));padding-top:20px;border-top:1px solid #4a4541;visibility:hidden}
+.det{position:absolute;top:100%;margin-top:36px;width:min(490px,calc(100vw - 2*max(2vw,16px) - 16px));padding:20px;border:1px solid rgba(241,236,230,.16);border-radius:14px;visibility:hidden;
+background:radial-gradient(75% 90% at 0 0,color-mix(in srgb,var(--c1) 17%,transparent),transparent),radial-gradient(70% 90% at 100% 100%,color-mix(in srgb,var(--c2) 13%,transparent),transparent),linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03) 45%,rgba(255,255,255,.05));
+box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 18px 40px rgba(0,0,0,.35)}
 .det.on{visibility:visible}
 .det::before{content:"";position:absolute;left:var(--stem,0);top:-23px;width:1px;height:22px;background:var(--mute)}
 .det p{margin:0;font-size:15px;line-height:1.6;color:#d8d0c7}
@@ -187,7 +189,7 @@ svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--ink);fo
 .mo,.mo.end,.mo.jb{width:auto;padding:0}
 .mb,.end .mb,.jb .mb{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:baseline;gap:12px;min-height:44px;padding:9px 0}
 .md{display:flex;gap:5px}.md i{border-radius:50%}
-.det{position:static;display:none;width:auto;margin:2px 0 18px 56px;padding-top:0;border:0}.det.on{display:block}.det::before{display:none}}
+.det{position:static;display:none;width:auto;margin:4px 0 18px 39px;padding:16px}.det.on{display:block}.det::before{display:none}}
 .tag{display:inline-flex;align-items:center;gap:6px;background:#2a2826;border-radius:999px;padding:3px 10px 3px 7px;font-size:12px;white-space:nowrap}
 .tag i,.leg i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 .people{display:flex;flex-wrap:wrap;gap:8px;padding:6px max(2vw,16px) 16px}
@@ -480,7 +482,7 @@ function drawPerson(){ const p=route.p, up=fromR!==EARTH&&fromR?.ps.includes(p)?
   const moment=d=>{ const i=moList.indexOf(d), on=d===openMo;
     const src=d.items.map((it,k)=>{const a=d.actors[k]||d.actors[0]; return `<b style="color:${ACT[a]||'inherit'}">${esc(it.replace(' (except Social Media)',''))}</b>`;}).join('');
     return `<li class="mo${d.key?' key':''}" data-i="${i}"><button type="button" class="mb" aria-expanded="${on}" aria-controls="det${i}" aria-label="${d.year}, ${esc(d.kw||d.items.join(', '))}${d.key?', key influence':''}">${year(d.year)}<span class="w">${esc(d.kw||d.items.join(', '))}</span><span class="md" aria-hidden="true">${d.actors.map(a=>`<i style="background:${ACT[a]};width:${DOT[d.imp||1]*2}px;height:${DOT[d.imp||1]*2}px"></i>`).join('')}</span></button>
-      <article class="det${on?' on':''}" id="det${i}"><p>${prose(d.label)}</p>${d.quote?`<blockquote>${prose(d.quote)}</blockquote>`:''}<div class="from">${src}${how(d)?`<span>${how(d)}</span>`:''}${d.src?`<a href="${esc(d.src)}">Source: ${esc(new URL(d.src).hostname.replace('www.',''))}</a>`:''}</div></article></li>`; };
+      <article class="det${on?' on':''}" id="det${i}" style="--c1:${ACT[d.actors[0]]||'#a8a19a'};--c2:${ACT[d.actors[1]||d.actors[0]]||'#a8a19a'}"><p>${prose(d.label)}</p>${d.quote?`<blockquote>${prose(d.quote)}</blockquote>`:''}<div class="from">${src}${how(d)?`<span>${how(d)}</span>`:''}${d.src?`<a href="${esc(d.src)}">Source: ${esc(new URL(d.src).hostname.replace('www.',''))}</a>`:''}</div></article></li>`; };
   let h=moList.filter(d=>d.timing!=='after').map(moment).join('');
   h+=`<li class="mo end"><div class="mb"><span class="y">Chose</span><strong class="w">${esc(p.major.split(';')[0])}</strong></div></li>`;
   yr=null;
@@ -505,28 +507,46 @@ function layPerson(){ const lane=$('lane'), t=$('track'); if(!lane.querySelector
   const cs=getComputedStyle(t), room=t.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
   const n=lane.querySelectorAll('.mo[data-i]').length+1.4+1.25*lane.querySelectorAll('.jb').length;
   lane.style.setProperty('--step',Math.min(168,Math.max(112,room/n))+'px');
-  const W=Math.max(room,lane.scrollWidth); let tall=0;
-  lane.querySelectorAll('.det').forEach(el=>{ const x=el.parentNode.offsetLeft, w=el.offsetWidth, left=Math.max(0,Math.min(x,(x<room?room:W)-w));
-    el.style.left=left-x+'px'; el.style.setProperty('--stem',Math.min(x-left,el.offsetWidth-1)+'px'); tall=Math.max(tall,el.offsetHeight); });
+  /* the glass card starts a little left of its moment, so its text lines up with the keyword */
+  const inset=Math.min(21,parseFloat(cs.paddingLeft)-6);
+  const W=Math.max(room,lane.querySelector('.row').lastElementChild.offsetLeft+lane.querySelector('.row').lastElementChild.offsetWidth-8); let tall=0;
+  lane.querySelectorAll('.det').forEach(el=>{ const x=el.parentNode.offsetLeft, w=el.offsetWidth, left=Math.max(-inset,Math.min(x-inset,(x<room?room:W)-w));
+    el.style.left=left-x+'px'; el.style.setProperty('--stem',Math.min(x-left-1,el.offsetWidth-16)+'px'); tall=Math.max(tall,el.offsetHeight); });
   lane.style.paddingBottom=tall+52+'px';
   $('more').hidden=t.scrollWidth<=t.clientWidth+1; braid(); }
 const DOT=[0,4,5.5,8];
-function braid(){ const lane=$('lane'), sv=$('braid'); if(!sv||narrow.matches) return; const mid=80, A=28, per=260, foot=190;
-  const ks=Object.keys(ACTC), y=(k,x)=>mid+A*Math.sin(x/per*2*Math.PI+k*Math.PI/2), end=lane.querySelector('.end').offsetLeft, x0=-Math.ceil(parseFloat(getComputedStyle($('track')).paddingLeft));
-  let s='';
+/* the braid flows slowly toward the choice; each dot rides its own strand.
+   When two dots of one moment meet, they pass side by side instead of covering each other */
+let flow=0, flowRaf=0, ride=null;
+const FLOW=24; /* seconds for one wave to pass */
+function braid(){ const lane=$('lane'), sv=$('braid'); if(!sv||narrow.matches) return; const mid=80, A=28, per=260, foot=140;
+  const ks=Object.keys(ACTC), end=lane.querySelector('.end').offsetLeft, x0=-Math.ceil(parseFloat(getComputedStyle($('track')).paddingLeft));
+  let s='', dots=''; const ms=[];
   const last=lane.querySelector('.row').lastElementChild; if(!last.classList.contains('end')) s+=`<line x1="${end}" x2="${last.offsetLeft}" y1="${mid}" y2="${mid}" stroke="#4a4541" stroke-dasharray="2 5"/>`;
-  let dots='';
   lane.querySelectorAll('.mo').forEach(li=>{ if(li.classList.contains('end')) return; const x=li.offsetLeft;
     if(li.classList.contains('jb')){ s+=`<line x1="${x}" x2="${x}" y1="${mid}" y2="${foot}" stroke="#34312f"/>`; dots+=`<circle cx="${x}" cy="${mid}" r="4" fill="#141414" stroke="#a8a19a" stroke-width="1.5"/>`; return; }
     const d=moList[li.dataset.i], acts=d.actors.filter(a=>ks.includes(a)), r=DOT[d.imp||1];
-    const ys=acts.map((a,i)=>d.timing==='after'?mid+(i-(acts.length-1)/2)*(2*r+4):y(ks.indexOf(a),x));
-    if(ys.length===2){ const gap=2*r+3-Math.abs(ys[0]-ys[1]); if(gap>0){ const up=ys[0]<=ys[1]?1:-1; ys[0]-=up*gap/2; ys[1]+=up*gap/2; } }
-    s+=`<line x1="${x}" x2="${x}" y1="${Math.min(...ys)}" y2="${foot}" stroke="${d===openMo?'#a8a19a':'#34312f'}"/>`;
-    dots+=acts.map((a,i)=>`<circle cx="${x}" cy="${ys[i]}" r="${r}" fill="${ACTC[a]}" stroke="#141414" stroke-width="2"/>`).join(''); });
-  s+=ks.map((a,k)=>{ let d=''; for(let x=x0;;x=Math.min(x+8,end)){ const t=Math.max(0,1-(end-x)/90); d+=(d?'L':'M')+x+','+(y(k,x)*(1-t)+mid*t).toFixed(1); if(x>=end) break; }
-    return `<path d="${d}" fill="none" stroke="${ACTC[a]}" stroke-opacity=".38" stroke-width="1.5"/>`; }).join('');
+    const still=d.timing==='after', ys=acts.map((a,i)=>mid+(i-(acts.length-1)/2)*(2*r+4));
+    s+=`<line${still?'':' class="st"'} x1="${x}" x2="${x}" y1="${Math.min(mid,...ys)}" y2="${foot}" stroke="${d===openMo?'#a8a19a':'#34312f'}"/>`;
+    dots+=acts.map((a,i)=>`<circle${still?'':' class="rd"'} cx="${x}" cy="${ys[i]}" r="${r}" fill="${ACTC[a]}" stroke="#141414" stroke-width="2"/>`).join('');
+    if(!still) ms.push({x,r,k:acts.map(a=>ks.indexOf(a))}); });
+  s+=ks.map(a=>`<path class="sd" fill="none" stroke="${ACTC[a]}" stroke-opacity=".38" stroke-width="1.5"/>`).join('');
   s+=dots+`<g class="halo"><circle cx="${end}" cy="${mid}" r="34" fill="#a77bd0" fill-opacity=".14"/><circle cx="${end}" cy="${mid}" r="20" fill="#a77bd0" fill-opacity=".32"/></g><circle cx="${end}" cy="${mid}" r="9" fill="#fff"/>`;
-  sv.setAttribute('width',lane.offsetWidth); sv.setAttribute('height',foot); sv.innerHTML=s; }
+  sv.setAttribute('width',lane.offsetWidth); sv.setAttribute('height',foot); sv.innerHTML=s;
+  const c=[...sv.querySelectorAll('.rd')], st=[...sv.querySelectorAll('.st')]; let n=0;
+  ms.forEach((m,i)=>{ m.st=st[i]; m.c=m.k.map(()=>c[n++]); });
+  ride={sv,mid,A,per,end,x0,ms,sd:[...sv.querySelectorAll('.sd')]}; sway();
+  if(!flowRaf&&!calm.matches){ let t0=null; const step=t=>{ if(route.v!=='person'||narrow.matches||calm.matches){ flowRaf=0; return; }
+      if(t0!==null) flow=(flow+Math.min(t-t0,100)/1000/FLOW)%1; t0=t; sway(); flowRaf=requestAnimationFrame(step); };
+    flowRaf=requestAnimationFrame(step); } }
+function sway(){ const {mid,A,per,end,x0,ms,sd}=ride;
+  /* the strands draw together over the last 90px, so they always arrive at the bright dot */
+  const y=(k,x)=>mid+A*Math.sin((x/per-flow)*2*Math.PI+k*Math.PI/2)*Math.min(1,Math.max(0,(end-x)/90));
+  sd.forEach((p,k)=>{ let d=''; for(let x=x0;;x=Math.min(x+8,end)){ d+=(d?'L':'M')+x+','+y(k,x).toFixed(2); if(x>=end) break; } p.setAttribute('d',d); });
+  ms.forEach(m=>{ const ys=m.k.map(k=>y(k,m.x)), need=2*m.r+3;
+    const dy=ys.length===2?Math.abs(ys[0]-ys[1]):need, dx=dy<need?Math.sqrt(need*need-dy*dy)/2:0;
+    m.c.forEach((c,i)=>{ c.setAttribute('cy',ys[i].toFixed(2)); c.setAttribute('cx',(m.x+(i?dx:-dx)).toFixed(2)); });
+    if(ys.length) m.st.setAttribute('y1',Math.min(...ys).toFixed(2)); }); }
 new ResizeObserver(()=>route.v==='person'&&layPerson()).observe($('track'));
 document.fonts?.ready.then(()=>route.v==='person'&&layPerson());
 
