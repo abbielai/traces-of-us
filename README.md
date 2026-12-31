@@ -1,6 +1,6 @@
 # Traces of Us — through Time and Area
 
-A zoomable website about how people chose their university major, read through four actors (relationship, information, self, environment) on a ground of privilege. ECUAD MDes Interaction Design, Project 4 "Inquiry", 2026.
+A zoomable website about how people chose their university major, read through four actors (relationship, information, self, circumstance) on a ground of privilege. ECUAD MDes Interaction Design, Project 4 "Inquiry", 2026.
 
 ## Files
 - `src.html` — the page template (HTML, CSS and D3 code)

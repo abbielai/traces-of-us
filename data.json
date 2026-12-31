@@ -292,7 +292,8 @@
 1,
 0,
 "",
-""
+"",
+"Plays, competitions"
 ],
 [
 "SE01",
@@ -303,15 +304,16 @@
 "My aunt gave me the coloured-pencil book set 《第一次畫色鉛筆就上色》 (Colour It Right the First Time)",
 [
 0,
-1,
+0,
 0,
 0
 ],
-"sought",
+"pushed",
 2,
 0,
 "I practised many of the exercises in that book on my own and became obsessed with colours and textures.",
-""
+"",
+"Coloured pencils"
 ],
 [
 "SE01",
@@ -330,7 +332,8 @@
 2,
 0,
 "",
-""
+"",
+"Ex libris"
 ],
 [
 "SE01",
@@ -349,7 +352,8 @@
 2,
 0,
 "I drew a lot at that time and felt energized.",
-""
+"",
+"Miss Potter"
 ],
 [
 "SE01",
@@ -368,15 +372,16 @@
 3,
 1,
 "I started to dream of studying abroad and becoming an animator.",
-""
+"",
+"Diamonds, glass beads"
 ],
 [
 "SE01",
 2014,
 "before",
-"relationship; environment",
-"Parents; Class / course",
-"Started academic art training (watercolour, sketching, calligraphy) at an art studio for the art entrance exam",
+"self; environment",
+"Preference; Class / course",
+"Asked my parents to let me start academic art training (watercolour, sketching, calligraphy) at an art studio for the art entrance exam",
 [
 1,
 0,
@@ -387,7 +392,8 @@
 1,
 0,
 "",
-""
+"",
+"Art studio"
 ],
 [
 "SE01",
@@ -406,7 +412,8 @@
 3,
 1,
 "I was inspired by her personality and life story.",
-""
+"",
+"Beatrix Potter"
 ],
 [
 "SE01",
@@ -425,7 +432,8 @@
 3,
 1,
 "It opened my eyes to the history, present and future of humankind, and I became curious about social science.",
-""
+"",
+"Sapiens"
 ],
 [
 "SE01",
@@ -444,7 +452,8 @@
 3,
 1,
 "I was nearly 17, the main character's age, and had to choose a major. The line \"Tell me, what do you plan to do with your one wild and precious life?\" became my faith. It gave me the courage to live a life I like and to dream big, like studying abroad, even though I had no money, information or connections.",
-""
+"",
+"Golden"
 ],
 [
 "SE01",
@@ -463,7 +472,8 @@
 3,
 1,
 "Serene's idea (跌跌撞撞，繼續做摯愛世界的人, \"stumbling along, keep being someone who loves the world\") moved me: mistakes and detours are fine, as long as you face the world sincerely and choose bravely. Looking back at 28, it also brought me hardship, but it made interdisciplinary learning normal for me.",
-""
+"",
+"Serene"
 ],
 [
 "SE01",
@@ -482,7 +492,8 @@
 3,
 0,
 "After an art university's graduation show, I realised I still wanted more depth of thinking to tell a story well. NTHU let me study social science and art and design together, so I chose its interdisciplinary program and confirmed anthropology in my second year.",
-""
+"",
+"Graduation show"
 ],
 [
 "PF-A",
@@ -501,7 +512,8 @@
 3,
 0,
 "",
-"https://covid-19.chinadaily.com.cn/culture/2014-06/30/content_17620289_2.htm"
+"https://covid-19.chinadaily.com.cn/culture/2014-06/30/content_17620289_2.htm",
+"A doctorate"
 ],
 [
 "PF-A",
@@ -520,7 +532,8 @@
 2,
 0,
 "",
-"https://praemiumimperiale.org/en/laureate/lee"
+"https://praemiumimperiale.org/en/laureate/lee",
+"Movies"
 ],
 [
 "PF-A",
@@ -539,7 +552,8 @@
 3,
 1,
 "",
-"https://cupblog.org/?p=26375"
+"https://cupblog.org/?p=26375",
+"Failed twice"
 ],
 [
 "PF-A",
@@ -558,7 +572,8 @@
 2,
 0,
 "",
-"https://www.backstage.com/news/director-lee-struggled-at-home-in-taiwan/"
+"https://www.backstage.com/news/director-lee-struggled-at-home-in-taiwan/",
+"Father’s condition"
 ],
 [
 "PF-A",
@@ -577,7 +592,8 @@
 2,
 0,
 "Theater was where I belonged.",
-"https://praemiumimperiale.org/en/laureate/lee"
+"https://praemiumimperiale.org/en/laureate/lee",
+"Theater"
 ],
 [
 "PF-B",
@@ -596,7 +612,8 @@
 3,
 0,
 "",
-"https://wikiwand.com/en/articles/Yo-Yo_Ma"
+"https://wikiwand.com/en/articles/Yo-Yo_Ma",
+"Cello"
 ],
 [
 "PF-B",
@@ -615,7 +632,8 @@
 3,
 1,
 "I knew I wasn't mature enough to do anything in music.",
-"https://api.thecrimson.com/article/2009/2/12/yo-yo-ma-goes-beyond-the-music"
+"https://api.thecrimson.com/article/2009/2/12/yo-yo-ma-goes-beyond-the-music",
+"Harvard"
 ],
 [
 "PF-B",
@@ -634,7 +652,8 @@
 1,
 0,
 "I actually discovered college as a community.",
-"https://thecrimson.com/article/2001/6/5/college-taught-ma-to-play-his"
+"https://thecrimson.com/article/2001/6/5/college-taught-ma-to-play-his",
+"Student orchestras"
 ],
 [
 "PF-C",
@@ -653,7 +672,8 @@
 2,
 0,
 "",
-"https://en.wikipedia.org/wiki/Jack_Ma"
+"https://en.wikipedia.org/wiki/Jack_Ma",
+"Pocket radio"
 ],
 [
 "PF-C",
@@ -672,7 +692,8 @@
 3,
 1,
 "",
-"https://en.wikipedia.org/wiki/Jack_Ma"
+"https://en.wikipedia.org/wiki/Jack_Ma",
+"Hotel tourists"
 ],
 [
 "PF-C",
@@ -691,7 +712,8 @@
 2,
 0,
 "",
-"https://en.wikipedia.org/wiki/Jack_Ma"
+"https://en.wikipedia.org/wiki/Jack_Ma",
+"Pen pals"
 ],
 [
 "PF-C",
@@ -710,7 +732,8 @@
 3,
 0,
 "",
-"https://en.wikipedia.org/wiki/Jack_Ma"
+"https://en.wikipedia.org/wiki/Jack_Ma",
+"Gaokao"
 ],
 [
 "PF-D",
@@ -729,7 +752,8 @@
 3,
 1,
 "",
-"https://clipsheet.strategiccommunication.wisc.edu/?p=210259"
+"https://clipsheet.strategiccommunication.wisc.edu/?p=210259",
+"Reliable prospect"
 ],
 [
 "PF-D",
@@ -748,7 +772,8 @@
 2,
 0,
 "",
-"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book"
+"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book",
+"Missed deadline"
 ],
 [
 "PF-D",
@@ -767,7 +792,8 @@
 2,
 0,
 "",
-"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book"
+"https://news.wttw.com/2025/10/08/robin-givhan-explores-life-legacy-fashion-icon-virgil-abloh-new-book",
+"Art history"
 ],
 [
 "PF-D",
@@ -786,7 +812,8 @@
 2,
 0,
 "Architecture would be my bridge.",
-"https://www.wallpaper.com/architecture/before-he-was-a-fashion-supernova-virgil-abloh-was-an-architecture-student-heres-how-it-shaped-him"
+"https://www.wallpaper.com/architecture/before-he-was-a-fashion-supernova-virgil-abloh-was-an-architecture-student-heres-how-it-shaped-him",
+"Architecture"
 ],
 [
 "PF-D",
@@ -805,7 +832,8 @@
 2,
 0,
 "",
-"https://en.wikipedia.com/wiki/Virgil_Abloh"
+"https://en.wikipedia.com/wiki/Virgil_Abloh",
+"Rem Koolhaas"
 ],
 [
 "PF-E",
@@ -824,7 +852,8 @@
 2,
 0,
 "",
-"https://en.wikipedia.org/wiki/Simu_Liu"
+"https://en.wikipedia.org/wiki/Simu_Liu",
+"Extra homework"
 ],
 [
 "PF-E",
@@ -843,7 +872,8 @@
 2,
 0,
 "",
-"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+"https://thecanadianencyclopedia.ca/en/article/simu-liu",
+"Talent shows"
 ],
 [
 "PF-E",
@@ -862,7 +892,8 @@
 3,
 1,
 "",
-"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+"https://thecanadianencyclopedia.ca/en/article/simu-liu",
+"Well-paid job"
 ],
 [
 "PF-E",
@@ -881,7 +912,8 @@
 1,
 0,
 "",
-"https://thecanadianencyclopedia.ca/en/article/simu-liu"
+"https://thecanadianencyclopedia.ca/en/article/simu-liu",
+"Hip hop"
 ],
 [
 "PF-F",
@@ -900,7 +932,8 @@
 3,
 1,
 "",
-"https://rosetta.to/u/aliabdaal/why-i-left-medicine-and-why-i-m-going-back"
+"https://rosetta.to/u/aliabdaal/why-i-left-medicine-and-why-i-m-going-back",
+"Medicine"
 ],
 [
 "PF-F",
@@ -919,7 +952,8 @@
 2,
 0,
 "",
-"https://rosetta.to/u/aliabdaal/answering-personal-questions-50k-subs-q-a"
+"https://rosetta.to/u/aliabdaal/answering-personal-questions-50k-subs-q-a",
+"Medicine plus coding"
 ],
 [
 "PF-F",
@@ -938,7 +972,8 @@
 1,
 0,
 "",
-"https://aliabdaal.com/?p=2619"
+"https://aliabdaal.com/?p=2619",
+"YouTube channel"
 ],
 [
 "PF-G",
@@ -957,7 +992,8 @@
 2,
 0,
 "",
-"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt",
+"Spaghetti bridges"
 ],
 [
 "PF-G",
@@ -976,7 +1012,8 @@
 3,
 0,
 "",
-"https://www.wikiwand.com/en/articles/Douglas_Coupland"
+"https://www.wikiwand.com/en/articles/Douglas_Coupland",
+"The sciences"
 ],
 [
 "PF-G",
@@ -995,7 +1032,8 @@
 3,
 0,
 "",
-"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt",
+"Left physics"
 ],
 [
 "PF-G",
@@ -1014,7 +1052,8 @@
 3,
 1,
 "It was sort of an accident—it really was.",
-"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt"
+"https://ecuad.arcabc.ca/_flysystem/repo-service/2025-02/8349-Extracted%20Text.txt",
+"Chance meeting"
 ],
 [
 "PF-G",
@@ -1033,7 +1072,8 @@
 2,
 0,
 "Immediately gravitated to the installation as my preferred art form.",
-"https://www.artforum.com/columns/douglas-coupland-speaks-about-his-survey-at-the-vancouver-art-gallery-221016/"
+"https://www.artforum.com/columns/douglas-coupland-speaks-about-his-survey-at-the-vancouver-art-gallery-221016/",
+"Installation art"
 ],
 [
 "PF-G",
@@ -1052,7 +1092,8 @@
 2,
 0,
 "The one place I've felt truly, totally at home.",
-"https://en.wikipedia.org/wiki/Douglas_Coupland"
+"https://en.wikipedia.org/wiki/Douglas_Coupland",
+"At home"
 ],
 [
 "IN01",
@@ -1071,7 +1112,8 @@
 2,
 0,
 "",
-""
+"",
+"Hatsune Miku"
 ],
 [
 "IN01",
@@ -1090,7 +1132,8 @@
 2,
 0,
 "",
-""
+"",
+"Art class"
 ],
 [
 "IN01",
@@ -1109,7 +1152,8 @@
 2,
 1,
 "",
-""
+"",
+"Illustrators"
 ],
 [
 "IN01",
@@ -1128,7 +1172,8 @@
 2,
 0,
 "",
-""
+"",
+"Not allowed"
 ],
 [
 "IN01",
@@ -1147,7 +1192,8 @@
 1,
 0,
 "",
-""
+"",
+"Summer painting"
 ],
 [
 "IN01",
@@ -1166,7 +1212,8 @@
 1,
 1,
 "",
-""
+"",
+"Online classes"
 ],
 [
 "IN01",
@@ -1185,7 +1232,8 @@
 3,
 1,
 "",
-""
+"",
+"Economics"
 ],
 [
 "IN01",
@@ -1204,7 +1252,8 @@
 2,
 0,
 "",
-""
+"",
+"Foundation course"
 ],
 [
 "IN01",
@@ -1223,7 +1272,8 @@
 2,
 0,
 "",
-""
+"",
+"Autonomy"
 ],
 [
 "IN01",
@@ -1242,7 +1292,8 @@
 2,
 0,
 "",
-""
+"",
+"The transfer"
 ],
 [
 "IN01",
@@ -1261,7 +1312,8 @@
 1,
 1,
 "",
-""
+"",
+"No portfolio"
 ],
 [
 "IN01",
@@ -1280,7 +1332,8 @@
 2,
 0,
 "",
-""
+"",
+"Xiaohongshu"
 ],
 [
 "IN01",
@@ -1299,7 +1352,8 @@
 2,
 0,
 "My parents weren't trying to control me; they were anxious and worried, and children worry along with them. When a child has her own direction, there's an anchor.",
-""
+"",
+"Anxious parents"
 ],
 [
 "IN01",
@@ -1318,7 +1372,8 @@
 1,
 0,
 "",
-""
+"",
+"Graduate school"
 ],
 [
 "IN02",
@@ -1337,7 +1392,8 @@
 3,
 1,
 "",
-""
+"",
+"Drawing"
 ],
 [
 "IN02",
@@ -1356,7 +1412,8 @@
 1,
 0,
 "",
-""
+"",
+"Music"
 ],
 [
 "IN02",
@@ -1375,7 +1432,8 @@
 2,
 0,
 "",
-""
+"",
+"Extreme Makeover"
 ],
 [
 "IN02",
@@ -1394,7 +1452,8 @@
 3,
 1,
 "",
-""
+"",
+"Interests test"
 ],
 [
 "IN02",
@@ -1413,7 +1472,8 @@
 2,
 0,
 "",
-""
+"",
+"Practical work"
 ],
 [
 "IN02",
@@ -1432,7 +1492,8 @@
 3,
 1,
 "",
-""
+"",
+"Broader field"
 ],
 [
 "IN02",
@@ -1451,7 +1512,8 @@
 3,
 1,
 "",
-""
+"",
+"Open-minded"
 ],
 [
 "IN02",
@@ -1470,7 +1532,8 @@
 2,
 0,
 "",
-""
+"",
+"Architecture"
 ],
 [
 "IN03",
@@ -1489,7 +1552,8 @@
 1,
 0,
 "",
-""
+"",
+"Childhood goal"
 ],
 [
 "IN03",
@@ -1508,7 +1572,8 @@
 2,
 0,
 "",
-""
+"",
+"Mind-reading"
 ],
 [
 "IN03",
@@ -1527,7 +1592,8 @@
 1,
 0,
 "",
-""
+"",
+"Others’ respect"
 ],
 [
 "IN03",
@@ -1546,7 +1612,8 @@
 1,
 0,
 "",
-""
+"",
+"Medicine"
 ],
 [
 "IN03",
@@ -1565,7 +1632,8 @@
 3,
 1,
 "",
-""
+"",
+"Combining art"
 ],
 [
 "IN03",
@@ -1584,7 +1652,8 @@
 2,
 0,
 "",
-""
+"",
+"Choosing carefully"
 ],
 [
 "IN03",
@@ -1603,7 +1672,8 @@
 2,
 0,
 "",
-""
+"",
+"Psychology"
 ],
 [
 "IN03",
@@ -1622,7 +1692,8 @@
 1,
 0,
 "",
-""
+"",
+"Logical thinking"
 ],
 [
 "IN04",
@@ -1641,7 +1712,8 @@
 2,
 0,
 "",
-""
+"",
+"Others’ stories"
 ],
 [
 "IN04",
@@ -1660,7 +1732,8 @@
 3,
 1,
 "I had just come to the US and didn't have many friends. My friends in Taiwan had this interest, and it felt cool that we could work toward the same goal. I'm not good at setting goals, but the people I met in junior high are important in my life.",
-""
+"",
+"A friend"
 ],
 [
 "IN04",
@@ -1679,7 +1752,8 @@
 1,
 0,
 "",
-""
+"",
+"Cautious dad"
 ],
 [
 "IN04",
@@ -1698,7 +1772,8 @@
 1,
 0,
 "",
-""
+"",
+"Two routes"
 ],
 [
 "IN04",
@@ -1717,7 +1792,8 @@
 1,
 0,
 "",
-""
+"",
+"Vet training"
 ],
 [
 "IN04",
@@ -1736,7 +1812,8 @@
 1,
 0,
 "",
-""
+"",
+"Salaries"
 ],
 [
 "IN04",
@@ -1755,7 +1832,8 @@
 1,
 0,
 "",
-""
+"",
+"Prescribing"
 ],
 [
 "IN04",
@@ -1774,7 +1852,8 @@
 1,
 0,
 "",
-""
+"",
+"Quite sure"
 ],
 [
 "IN04",
@@ -1793,14 +1872,15 @@
 1,
 0,
 "",
-""
+"",
+"Wolf park"
 ],
 [
 "IN04",
 2021,
 "after",
-"environment; information",
-"Class / course; Job / Work",
+"environment; information; self",
+"Class / course; Job / Work; Filter",
 "In spring of year 2, the last chance to switch, he moved to computer science: he cared about having a good life, felt counselling is about the process of release rather than results, and could only bear listening to certain people",
 [
 1,
@@ -1812,7 +1892,8 @@
 3,
 1,
 "",
-""
+"",
+"Computer science"
 ],
 [
 "IN04",
@@ -1831,7 +1912,8 @@
 2,
 0,
 "I didn't hold on to my dream; I chose for a living. Dreams are cool.",
-""
+"",
+"No fallback"
 ],
 [
 "IN05",
@@ -1850,7 +1932,8 @@
 2,
 0,
 "",
-""
+"",
+"Creativity"
 ],
 [
 "IN05",
@@ -1869,7 +1952,8 @@
 1,
 0,
 "",
-""
+"",
+"Confused"
 ],
 [
 "IN05",
@@ -1888,7 +1972,8 @@
 1,
 0,
 "",
-""
+"",
+"Canada on TV"
 ],
 [
 "IN05",
@@ -1907,7 +1992,8 @@
 1,
 0,
 "",
-""
+"",
+"Older sister"
 ],
 [
 "IN05",
@@ -1926,7 +2012,8 @@
 3,
 1,
 "My parents told me I may choose Canada; my brother is already in Canada, maybe you should go there.",
-""
+"",
+"Brother in Canada"
 ],
 [
 "IN05",
@@ -1945,7 +2032,8 @@
 1,
 0,
 "",
-""
+"",
+"Three countries"
 ],
 [
 "IN05",
@@ -1964,7 +2052,8 @@
 3,
 1,
 "",
-""
+"",
+"Canada"
 ],
 [
 "IN05",
@@ -1983,7 +2072,8 @@
 2,
 0,
 "",
-""
+"",
+"Digital Media"
 ]
 ],
 "jobs": [
