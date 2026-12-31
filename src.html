@@ -389,7 +389,9 @@ function drawRegion(){ { const eo=ymode==='source'; $('erow').hidden=!eo; }
   zoomer.extent([[m.l,0],[W-m.r,H]]).translateExtent([[m.l,0],[W-m.r,H]]);
   const lineM=d3.line().curve(d3.curveMonotoneX);
   const line=pts=>ymode==='build'?lineM(pts):pts.map((q,k)=>{ if(!k) return `M${q[0]},${q[1]}`; const p0=pts[k-1], dx=Math.max((q[0]-p0[0])*.5,14); return `C${p0[0]+dx},${p0[1]} ${q[0]-dx},${q[1]} ${q[0]},${q[1]}`; }).join('');
-  const AV={relationship:0,environment:1,self:2,information:3}, yv=d3.scaleLinear([0,3],[H-m.b-14,m.t+14]);
+  const AV={relationship:0,environment:1,self:2,information:3}, yb=H-m.b-14, yt=m.t+14, yh=yb-yt, yin=yh*.09,
+    /* the two outer rows sit a little inside the edges, clear of the years and the top; the middle two stay on the thirds */
+    yv=d3.scaleLinear([0,1,2,3],[yb-yin,yb-yh/3,yt+yh/3,yt+yin]);
   const val=ms=>d3.mean(ms.flatMap(d=>d.actors.map(a=>AV[a]).filter(v=>v!=null)));
   const r=rnd(R.c.length*977+R.ps.length);
   const ih=H-m.t-m.b, atmos=d3.range(18).map(i=>({y0:m.t+r()*ih, y1:m.t+r()*ih, amp:10+r()*26, f:.6+r()*1.4, ph:r()*6.28, sp:.05+r()*.09, op:.07+r()*.16, w:.6+r()*.9}));
